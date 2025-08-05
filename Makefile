@@ -79,6 +79,7 @@ update-terraform-provider: ## Update provider.tf with the service account token
 		echo "$(RED)SECRET variable is required$(NC)"; exit 1; \
 	fi
 	@echo "$(YELLOW)Updating provider.tf...$(NC)"
+	@sed -i 's|base_url      = ".*"|base_url      = "$(UNLEASH_URL)"|' provider.tf
 	@sed -i 's|authorization = ".*"|authorization = "$(SECRET)"|' provider.tf
 	@echo "$(GREEN)✓ provider.tf updated$(NC)"
 
