@@ -9,5 +9,5 @@ terraform {
 
 provider "unleash" {
   base_url      = "http://localhost:4242"
-  authorization = "user:e39e69fa69fe831c19b7bb64e43ea9900aca784d642fe505d48055ef"
+  authorization = "user:79b30e96dfe28156e0455d434ff4b3ee0c6af0799921d3644ccaf55e"
 }

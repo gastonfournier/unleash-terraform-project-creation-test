@@ -27,3 +27,14 @@ resource "unleash_project" "project_5" {
   name        = "Fifth project"
   description = "My fifth project"
 }
+
+resource "unleash_environment" "space" {
+  name = "outerspace"
+  type = "vacuum"
+}
+
+resource "unleash_project_environment" "approvals" {
+  project_id = unleash_project.project_1.id
+  environment_name = unleash_environment.space.name
+  enabled = true
+}
